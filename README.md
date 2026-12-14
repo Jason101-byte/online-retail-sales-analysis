@@ -3,6 +3,10 @@
 ## Overview
 An interactive Excel dashboard analysing the French market of a UK-based online retailer using historical transaction data.
 
+## Dashboard preview
+
+![Online retail sales dashboard](./Online%20Retail%20Analysis.png)
+
 ## Objectives
 - Monitor gross sales, net revenue and cancellation value.
 - Identify high-value customers and products.
@@ -25,4 +29,4 @@ Microsoft Excel, Power Query, PivotTables, PivotCharts and slicers.
 [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online-retail).
 
 ## Limitations
-Historical descriptive analysis of one market. Costs and cancellation reasons are unavailable; revenue is not profit. Dashboard image and workbook will be added separately after review.
+Historical descriptive analysis of one market. Costs and cancellation reasons are unavailable; revenue is not profit. The Excel workbook is not yet published.
